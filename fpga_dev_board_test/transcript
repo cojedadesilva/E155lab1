@@ -1,0 +1,56 @@
+# Reading pref.tcl
+# //  Questa Lattice OEM Edition-64
+# //  Version 2024.2 win64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading project testlab1
+# Compile of testbench.sv failed with 2 errors.
+# Compile of top.sv was successful with warnings.
+# Compile of leds_co.sv was successful with warnings.
+# Compile of lab1_co.sv was successful with warnings.
+# 4 compiles, 1 failed with 2 errors.
+# Compile of testbench.sv failed with 2 errors.
+# Compile of testbench.sv failed with 4 errors.
+# Compile of top.sv was successful with warnings.
+# Compile of leds_co.sv was successful with warnings.
+# Compile of lab1_co.sv was successful with warnings.
+# 4 compiles, 1 failed with 4 errors.
+# Compile of testbench.sv failed with 2 errors.
+# Compile of top.sv was successful with warnings.
+# Compile of leds_co.sv was successful with warnings.
+# Compile of lab1_co.sv was successful with warnings.
+# 4 compiles, 1 failed with 2 errors.
+# Compile of testbench.sv was successful with warnings.
+# Compile of top.sv was successful with warnings.
+# Compile of leds_co.sv was successful with warnings.
+# Compile of lab1_co.sv was successful with warnings.
+# 4 compiles, 0 failed with no errors.
+vsim -gui work.testbench -novopt
+# vsim -gui work.testbench -novopt 
+# Start time: 03:40:56 on Sep 03,2025
+# ** Error (suppressible): (vsim-12110) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Error loading design
+# End time: 03:40:57 on Sep 03,2025, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 10
+vsim -gui -vopt work.testbench -voptargs=+acc
+# vsim -gui -vopt work.testbench -voptargs="+acc" 
+# Start time: 03:41:48 on Sep 03,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Error: C:/Users/COJEDADESILVA/Downloads/fpga_dev_board_test/fpga_dev_board_test/source/impl_1/leds_co.sv(12): Module 'HSOSC' is not defined.
+#  For instance 'hf_osc' at path 'testbench.dut.leds_co'
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=1.
+# Error loading design
+# End time: 03:41:48 on Sep 03,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 2

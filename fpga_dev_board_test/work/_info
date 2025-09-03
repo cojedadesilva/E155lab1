@@ -1,0 +1,111 @@
+m255
+K4
+z2
+!s11f vlog 2024.2 2024.05, May 20 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/COJEDADESILVA/Downloads/fpga_dev_board_test/fpga_dev_board_test
+vlab1_co
+2C:/Users/COJEDADESILVA/Downloads/fpga_dev_board_test/fpga_dev_board_test/source/impl_1/lab1_co.sv
+Z1 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z2 !s110 1756896016
+!i10b 1
+!s100 [fi6O<TeCkJDU5GDn8Z4=2
+Io5T9m29=_GUGUKZ@ol^YN2
+S1
+R0
+w1756892417
+8C:/Users/COJEDADESILVA/Downloads/fpga_dev_board_test/fpga_dev_board_test/source/impl_1/lab1_co.sv
+FC:/Users/COJEDADESILVA/Downloads/fpga_dev_board_test/fpga_dev_board_test/source/impl_1/lab1_co.sv
+!i122 14
+L0 8 46
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 OL;L;2024.2;79
+r1
+!s85 0
+31
+Z5 !s108 1756896016.000000
+!s107 C:/Users/COJEDADESILVA/Downloads/fpga_dev_board_test/fpga_dev_board_test/source/impl_1/lab1_co.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/COJEDADESILVA/Downloads/fpga_dev_board_test/fpga_dev_board_test/source/impl_1/lab1_co.sv|
+!i113 0
+Z6 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z7 tCvgOpt 0
+vleds_co
+2C:/Users/COJEDADESILVA/Downloads/fpga_dev_board_test/fpga_dev_board_test/source/impl_1/leds_co.sv
+R1
+R2
+!i10b 1
+!s100 Wn6Jf4Nc;[J9Z4A;C@UIA2
+IENAkAzVbUCBMM^QU:`nC<2
+S1
+R0
+w1756892502
+8C:/Users/COJEDADESILVA/Downloads/fpga_dev_board_test/fpga_dev_board_test/source/impl_1/leds_co.sv
+FC:/Users/COJEDADESILVA/Downloads/fpga_dev_board_test/fpga_dev_board_test/source/impl_1/leds_co.sv
+!i122 13
+L0 1 25
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/COJEDADESILVA/Downloads/fpga_dev_board_test/fpga_dev_board_test/source/impl_1/leds_co.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/COJEDADESILVA/Downloads/fpga_dev_board_test/fpga_dev_board_test/source/impl_1/leds_co.sv|
+!i113 0
+R6
+R7
+vtestbench
+2C:/Users/COJEDADESILVA/Downloads/testbench.sv
+R1
+R2
+!i10b 1
+!s100 Y3fPDZ[BF081`VLCae_<E1
+I3RT:V8[L;C2CM26=5100Q0
+S1
+R0
+w1756896013
+8C:/Users/COJEDADESILVA/Downloads/testbench.sv
+FC:/Users/COJEDADESILVA/Downloads/testbench.sv
+!i122 11
+L0 1 135
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/COJEDADESILVA/Downloads/testbench.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/COJEDADESILVA/Downloads/testbench.sv|
+!i113 0
+R6
+R7
+vtop
+2C:/Users/COJEDADESILVA/Downloads/fpga_dev_board_test/fpga_dev_board_test/source/impl_1/top.sv
+R1
+R2
+!i10b 1
+!s100 ^UojGNg^>8;ijT4RH=iH@0
+IA2>cQG<o?Che;CTN]cK;Y3
+S1
+R0
+w1756893119
+8C:/Users/COJEDADESILVA/Downloads/fpga_dev_board_test/fpga_dev_board_test/source/impl_1/top.sv
+FC:/Users/COJEDADESILVA/Downloads/fpga_dev_board_test/fpga_dev_board_test/source/impl_1/top.sv
+!i122 12
+L0 1 7
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/COJEDADESILVA/Downloads/fpga_dev_board_test/fpga_dev_board_test/source/impl_1/top.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/COJEDADESILVA/Downloads/fpga_dev_board_test/fpga_dev_board_test/source/impl_1/top.sv|
+!i113 0
+R6
+R7
